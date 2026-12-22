@@ -16,6 +16,10 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 Godot's own list of the third-party software inside the engine (licence texts and copyright notices) is in `LICENSES-GODOT.txt`, next to the game.
 
+## Grave warden animations: KayKit (CC0 1.0)
+Seven clips of the warden (a wide swing, a thrust, an overhead chop, idle, a heavy walk, a hit reaction and a fall) come from KayKit Character Animations 1.1 by Kay Lousberg, retargeted by us onto our own skeleton (tools/retarget.gd). Public domain (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/), no credit required; given here with thanks. https://www.kaylousberg.com
+The warden's body is made of ready-made parts, recoloured and cut down by us (tools/build_warden.py): the Peasant body, arms and legs, the Ranger boots, one pauldron and the hooded head from Quaternius Modular Character Outfits (Fantasy, CC0 1.0, https://quaternius.com), and a Lantern_01 model from Poly Haven (CC0 1.0, https://polyhaven.com), cut to 700 triangles. Its torn coat skirt, short cape and its rusted blade are our own work (tools/build_warden.py).
+
 ## Hero and animations: Quaternius (CC0 1.0)
 The hero model (Ranger outfit, recoloured and cut down by us), the weapon and its 14 animation clips come from the free packs by Quaternius (Universal Animation Library 1 and 2, Universal Base Characters, Modular Character Outfits). Public domain (CC0 1.0), no credit required; given here with thanks. https://quaternius.com
 
@@ -24,3 +28,20 @@ Models and 1k textures from https://polyhaven.com (CC0 1.0): `gothic_statue`, `l
 
 ## Made for this game
 Pointed arches, pillars, gravestones, candle stands, bare trees, rose window (`tools/build_parts.py`), the painted night sky, fog and puddle sprites (`tools/build_textures.py`), the rules, animation blending, camera and everything else in `scripts/`: made by us.
+
+## Animations: Mixamo (Adobe)
+Animations: Mixamo (Adobe), used under the Mixamo terms. Converted by us onto our own skeleton (tools/mixamo_import.gd).
+
+## Sound effects: ElevenLabs
+Sound effects generated with ElevenLabs (our account).
+
+## The troll's body: "Horned Abyssal", Inferno Enemy Pack, CC BY 4.0, Sotudios
+Changes by us: cut from 56k to 40k triangles, bent to our skeleton, rigged and weighted by us, recoloured to ash stone with dull embers, our own tiling grain added. Licence: https://creativecommons.org/licenses/by/4.0/
+
+## The first enemy set (small enemies)
+All CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . Changed: cut to 12k triangles, maps to 1K and retoned, bent to our skeleton.
+- Heavy knight body: "Corrupted Enemy Pack by Sotudios" (Unholy Knight; emblem on the breast painted out).
+- Hollow body: "Undead Enemy Pack by Sotudios" (Rotwalker).
+- Shield soldier body: "Undead Enemy Pack by Sotudios" (Ossuary Legionary).
+
+The first enemy set's sword, spear, greatsword and kite shield, and their textures, are our own work (tools/build_foe_props.py); nothing downloaded.
