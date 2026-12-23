@@ -36,7 +36,7 @@ Animations: Mixamo (Adobe), used under the Mixamo terms. Converted by us onto ou
 Sound effects generated with ElevenLabs (our account).
 
 ## The troll's body: "Horned Abyssal", Inferno Enemy Pack, CC BY 4.0, Sotudios
-Changes by us: cut from 56k to 40k triangles, bent to our skeleton, rigged and weighted by us, recoloured to ash stone with dull embers, our own tiling grain added. Licence: https://creativecommons.org/licenses/by/4.0/
+Changes by us: cut from 56k to 40k triangles, our skeleton fitted to the model in its own shape and proportions (evenly scaled), rigged and weighted by us, recoloured to ash stone with dull embers, our own tiling grain added. Licence: https://creativecommons.org/licenses/by/4.0/
 
 ## The first enemy set (small enemies)
 All CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . Changed: cut to 12k triangles, maps to 1K and retoned, bent to our skeleton.
