@@ -2,17 +2,16 @@
   "date": "2026-12-24",
   "engine": "4.8",
   "notes": [
-    "The parry is a longer move of the whole body, so you can see it.",
-    "When it works: a short freeze, sparks and a long metal ring, and the foe's weapon arm flies wide.",
-    "A parried foe stays open for 1.8 seconds instead of 1.",
-    "Miss it, and the shield only cuts the air: no ring, no sparks.",
-    "The big foe can't be parried, and now you can tell: you are thrown back.",
-    "Press for a parry a tiny bit earlier than before."
+    "The axe can be held in two hands: press C, as with the longsword.",
+    "Two hands: heavier blows, their own stance and block, 10% more damage and stamina cost.",
+    "The axe's handle is a little longer.",
+    "A new parry sound: a short hard clash of steel, no bell.",
+    "Big last blows of the axe and the longsword no longer end in a long crouch."
   ],
-  "notes_signature": "eG5jFsEWQyNGAdSjNZGJLNaFhs6+dKW3K1A+q5JjNUeFP40FLKlFaTP43ono5PWKUNHvUd4jJdEYQ6HABlOozBrtbXQ3qGSJsT2RVWTmlI9gXwyTvT+bgPrwWSoYKBEBPn70jkvosbkvo3yUNOerPQ3BOxtxt3lm50gcTuy4u2jyiIlibSMLQKeHyDubHV5SBYFyLDX6/j3ACAvC20348XcEWSUmYKMnzUf3YvX+hOiqbkMz8WoeslFfHmafyzBwbMs9smkwfHEhJbHwAzwwCkbg79VHIsphV/DapNgRWaRivzjjFOA3bOaiFrStPV8LfjqJSr6FzxBbQL/+uzr0JSVtGnS0g+cuQQvuDopzhogD1pktYfhsI1lqnhilHnAGwMGWbJ6FXJBD5SLPtZ+En+hmRoIAKVFxYQOVDqnb0CCMLLXdcvLlv7eePocAiCcNGKOj1yS91OLXWvLFd79X9J8X36dxSNkfo/s8nbf0jS5KfP6PhLDBzYFV2SHsjYgX",
-  "sha256": "50ee9b5f593fd6b7ad946c619bf2d0547ee9e74d52b939e3687b69b6361fd2e7",
-  "signature": "EF9G7YZDxyvlBP6j8QGbzTpmJGBHDka8G26uPwvSs+VPF/UnN4AIAl9yvhugIAe3tTzp7a2InHHNTmv3FOIG5aFT0dfQIdjwI1DDWuqznxXgptpKyAdOVwHHYRRji0xP7rZZv2Ssc7z18529kkdYvOj6442pmdmDrcKqyayzqt5u4zjeXaB1N6GiX2foH5IUj3PmVzxwjB18vAPtHWm4i/F65mdNEyYvjDa4hFwE4T1OL+HTh22pZcu4sH372AaEAMm3N9bnZ6JMhQcXHF8Bmp6dVERMO4Abs8+j78k/0E6pB74FEKyALyYsgaZl2e6edI6KnGQYfTgSgh17LW0YULmkVkxRdtInSuyDHHDJrZ9XEfA1yTHKXauzciCzSNEEvLFUeTvuNQhPrYydjffR8ndTfVfXu+wNdaRGGxGA+q+MukOb7dAzVd+otmjFAR7X31O2RQo3UlhOYJpRQ/QAF4VhLt5yi1N+65jBU/DAmIHtJxYN4kQfI0yDj6jpovZC",
-  "size": 70540940,
+  "notes_signature": "GWYv5LPiqNKwHHsWCcTX5N6ACD1S9DWJ4DIAYlwnkr2/Fb2Ev2lDa/SsmDYRATFiw+yPG0QCgsax90Mijgsycuo0i1SOMYMGG1vH3q8kq0JwS7OUhQWmqG0fi34m0PLt8XKwZ+eG3XKi1GlVH0+y33HRSIM4Je9ilICYzMgTEA5/YYg8pW4J4oxS7aaBb8FR0Q/zlSb0BGS1IgqFYzG/dWAehVVkYuMnGRLXpZDAmHRXp9F7uIpOr1DLmaGu1ugP/nc1py/vbDsiGZKYpIuzLqb1b89HdhtxGfa+OLCRjN1zsyaUugYI9ra+WBm4EqaDE1xjtIvXauTfm8GB+JK2NGKzBiNDPtd7LJG9yaTv9PtjEPkXmwm3J7A2MSjdRFF+KheuVIHYaywPCFhTM8p6xAIOFAuFrp0Qx21BGojpaixfOGxYVz9pqMZPqkfzf7XTvJUBFEeRC0P1Qn4SRZrzv3p/SOgwpnDkaB9+ZoacW8DMsHkWLphwaYUDqKyD/DyH",
+  "sha256": "bb16173727d4a2a90c4ec4ed32ccd715bc56fdffb5cd0296b9169d1838845576",
+  "signature": "lnQObYwQHpkEjFei07bfckfQIclRnHG0GfJwyMM1Q84DNOdPip1I96ZP8y72fbGuG2dGEXxBzJfdpB2ueUchZhxdS7vb7mySn3889KHyDJVO9saIVSs61Pmz77PEZJvkt8FYi8dQ+rTfb+wV2gNTP1lnlqhmO7eFikfuNdeW+aBnQLS9+G4U9zHjUsU1HWCJUyZiuugATFbUbkbs4PeP/Hi8F+hQPUyDzAost+t3C7rfMxQZ764Ib5Kp0FpnODRcHk0F7YGGAZA7OYXdYGJrLQg6/9Y6nyAxJ/kwiOR9sijKCRbD3JE5d4RJVkHLK/U/wKTz85QS8tQVTWRIANYE09vO/MYsdP7klq84pCLa7YLgq9N+SZXMyftNFrjmunZNGSaHtWYLY69J/7JIrhahjRMtP08KyOpS5lZA3hgkYUIyt3aO8P7my98b2KrfQxdZrg3humBlCNyiIHcacYgrhwhkimB+N6Zl1mtYnJdjfvyy7BYEoQKNJFwPeC+NGRYJ",
+  "size": 71280608,
   "starter": 1,
-  "version": "0.6.7"
+  "version": "0.6.8"
 }
