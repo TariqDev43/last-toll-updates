@@ -2,19 +2,17 @@
   "date": "2026-12-24",
   "engine": "4.8",
   "notes": [
-    "No more gliding: in a blow you move only as far as your feet really step.",
-    "Enemies no longer slide into their blows either; they walk up, then strike.",
-    "Your reach is a little shorter standing still, so step in or attack from a run.",
-    "Running attacks carry the speed of your sprint.",
-    "After a parry, the follow-up stab now reaches the foe.",
-    "Lock-on changes only when you press its button: chest, one leg, the other leg.",
-    "Blades are worn steel, not glowing white, and sword sounds match the swing.",
-    "New axe swings, and new blows for the hollow and the soldier."
+    "The parry is a longer move of the whole body, so you can see it.",
+    "When it works: a short freeze, sparks and a long metal ring, and the foe's weapon arm flies wide.",
+    "A parried foe stays open for 1.8 seconds instead of 1.",
+    "Miss it, and the shield only cuts the air: no ring, no sparks.",
+    "The big foe can't be parried, and now you can tell: you are thrown back.",
+    "Press for a parry a tiny bit earlier than before."
   ],
-  "notes_signature": "jERv4KDYn/pc0AoAFBecyVKVk8PIM+vQRdFhj17UVO0BDL74lkBT1ZOzaD6v8Ex3mSHA/lgDBUV0RC+jVjDJAd+khWMTvzNl2M55YGxCEvR5uaZR4GkqzN+JKXsZECarVWV6H0Jac+ieTFYT8oMW3PKmKsTd2oBSvU+bUK4PJQD3qHTsBKoP+U1Lvyzc+L03x1WD6CU1bm1Xmt3GBTkbRA+h8Xok44teVuEEw4IMiJ+8Z/HaMlswMZrMPvQ0M5Phk3ZmQK1JRmQXiXe/0S28OYGpcEBRlV8NcJkxUpeI9ZvUgYBlquNiZMvSz3A3D6lkO8oo2NNjAML170gJZEBPJboX86gEntqfSBPfwSILHIt3pu62IZ4q0qep6vrg8wrDQetOmLV2CjkcW24kMUb/3VGOmipnnJHJRfNP7St1i3lMWYlI5soxxb9FpzofJDe0wLEFPYFE82g36+xqSCtJJe9+6cGchQouXBtw6QqLliFTj7Lvpg6TCGG/C1BNiaNz",
-  "sha256": "78c34e435b6a36b4bfd2ca4bddfba8158e587ab0e4675b7f523f68c7ce454242",
-  "signature": "G7YgYq/XxNxd+8YNtEI2S3A0uSgAucpO6XYl7V59YcAJonKdun+fvFJ23r29aPpB7wkiqndhx6kjJzDzrXcNyz5BJkBTb9yDotlNrvXjcz5IFH1RpxHpBYYYXLxpVKYElLt7eCz8odl0pxMoylLUyNk9Pq9swmwJJTa5ZlVcO/Dp4xXWR3onJwqjxN1M1qg3DoFH1RTSrlz8+RF9fBqMKnRXRXPjgOM/XlkM7ZTtwATm82RF3hHK4VCEUPs5pbaZR/yWa/BlYS3DMaKhJfjaCrnjXt75vLD5AZV+Z+bLPOx9LJ5HsmT6irrNLKy8dwopx106MX4NMLIJoainO4GJoC7CCskIsS9/ykBDCm4RAgMwilPvmuoMYNBKW7l4Y/VP0g6K7t3VimUZ6Z8CrU0eZxgBquYvktlwGLLlqHlFVj8JO2nbleGngYXxnGT1NPJ67bpbgM0r8t5jezo+QMzNlJBR+JPc8/zV1VAqC0IofSNQuoPe+8F+WShPXPQ2XZML",
-  "size": 70318400,
+  "notes_signature": "eG5jFsEWQyNGAdSjNZGJLNaFhs6+dKW3K1A+q5JjNUeFP40FLKlFaTP43ono5PWKUNHvUd4jJdEYQ6HABlOozBrtbXQ3qGSJsT2RVWTmlI9gXwyTvT+bgPrwWSoYKBEBPn70jkvosbkvo3yUNOerPQ3BOxtxt3lm50gcTuy4u2jyiIlibSMLQKeHyDubHV5SBYFyLDX6/j3ACAvC20348XcEWSUmYKMnzUf3YvX+hOiqbkMz8WoeslFfHmafyzBwbMs9smkwfHEhJbHwAzwwCkbg79VHIsphV/DapNgRWaRivzjjFOA3bOaiFrStPV8LfjqJSr6FzxBbQL/+uzr0JSVtGnS0g+cuQQvuDopzhogD1pktYfhsI1lqnhilHnAGwMGWbJ6FXJBD5SLPtZ+En+hmRoIAKVFxYQOVDqnb0CCMLLXdcvLlv7eePocAiCcNGKOj1yS91OLXWvLFd79X9J8X36dxSNkfo/s8nbf0jS5KfP6PhLDBzYFV2SHsjYgX",
+  "sha256": "50ee9b5f593fd6b7ad946c619bf2d0547ee9e74d52b939e3687b69b6361fd2e7",
+  "signature": "EF9G7YZDxyvlBP6j8QGbzTpmJGBHDka8G26uPwvSs+VPF/UnN4AIAl9yvhugIAe3tTzp7a2InHHNTmv3FOIG5aFT0dfQIdjwI1DDWuqznxXgptpKyAdOVwHHYRRji0xP7rZZv2Ssc7z18529kkdYvOj6442pmdmDrcKqyayzqt5u4zjeXaB1N6GiX2foH5IUj3PmVzxwjB18vAPtHWm4i/F65mdNEyYvjDa4hFwE4T1OL+HTh22pZcu4sH372AaEAMm3N9bnZ6JMhQcXHF8Bmp6dVERMO4Abs8+j78k/0E6pB74FEKyALyYsgaZl2e6edI6KnGQYfTgSgh17LW0YULmkVkxRdtInSuyDHHDJrZ9XEfA1yTHKXauzciCzSNEEvLFUeTvuNQhPrYydjffR8ndTfVfXu+wNdaRGGxGA+q+MukOb7dAzVd+otmjFAR7X31O2RQo3UlhOYJpRQ/QAF4VhLt5yi1N+65jBU/DAmIHtJxYN4kQfI0yDj6jpovZC",
+  "size": 70540940,
   "starter": 1,
-  "version": "0.6.6"
+  "version": "0.6.7"
 }
