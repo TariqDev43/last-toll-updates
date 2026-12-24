@@ -2,16 +2,16 @@
   "date": "2026-12-24",
   "engine": "4.8",
   "notes": [
-    "The axe can be held in two hands: press C, as with the longsword.",
-    "Two hands: heavier blows, their own stance and block, 10% more damage and stamina cost.",
-    "The axe's handle is a little longer.",
-    "A new parry sound: a short hard clash of steel, no bell.",
-    "Big last blows of the axe and the longsword no longer end in a long crouch."
+    "The first heavy blow of sword and shield, and of the one-hand axe, is a new cut: he stays upright.",
+    "With sword and shield it reaches a little further, so all three heavy blows land.",
+    "Light chains flow: each click runs straight into the next swing.",
+    "Two light blows that end low come back up about twice as fast.",
+    "To try: F7 makes small enemies flinch, and the third heavy knocks them down. F7 again turns it off."
   ],
-  "notes_signature": "GWYv5LPiqNKwHHsWCcTX5N6ACD1S9DWJ4DIAYlwnkr2/Fb2Ev2lDa/SsmDYRATFiw+yPG0QCgsax90Mijgsycuo0i1SOMYMGG1vH3q8kq0JwS7OUhQWmqG0fi34m0PLt8XKwZ+eG3XKi1GlVH0+y33HRSIM4Je9ilICYzMgTEA5/YYg8pW4J4oxS7aaBb8FR0Q/zlSb0BGS1IgqFYzG/dWAehVVkYuMnGRLXpZDAmHRXp9F7uIpOr1DLmaGu1ugP/nc1py/vbDsiGZKYpIuzLqb1b89HdhtxGfa+OLCRjN1zsyaUugYI9ra+WBm4EqaDE1xjtIvXauTfm8GB+JK2NGKzBiNDPtd7LJG9yaTv9PtjEPkXmwm3J7A2MSjdRFF+KheuVIHYaywPCFhTM8p6xAIOFAuFrp0Qx21BGojpaixfOGxYVz9pqMZPqkfzf7XTvJUBFEeRC0P1Qn4SRZrzv3p/SOgwpnDkaB9+ZoacW8DMsHkWLphwaYUDqKyD/DyH",
-  "sha256": "bb16173727d4a2a90c4ec4ed32ccd715bc56fdffb5cd0296b9169d1838845576",
-  "signature": "lnQObYwQHpkEjFei07bfckfQIclRnHG0GfJwyMM1Q84DNOdPip1I96ZP8y72fbGuG2dGEXxBzJfdpB2ueUchZhxdS7vb7mySn3889KHyDJVO9saIVSs61Pmz77PEZJvkt8FYi8dQ+rTfb+wV2gNTP1lnlqhmO7eFikfuNdeW+aBnQLS9+G4U9zHjUsU1HWCJUyZiuugATFbUbkbs4PeP/Hi8F+hQPUyDzAost+t3C7rfMxQZ764Ib5Kp0FpnODRcHk0F7YGGAZA7OYXdYGJrLQg6/9Y6nyAxJ/kwiOR9sijKCRbD3JE5d4RJVkHLK/U/wKTz85QS8tQVTWRIANYE09vO/MYsdP7klq84pCLa7YLgq9N+SZXMyftNFrjmunZNGSaHtWYLY69J/7JIrhahjRMtP08KyOpS5lZA3hgkYUIyt3aO8P7my98b2KrfQxdZrg3humBlCNyiIHcacYgrhwhkimB+N6Zl1mtYnJdjfvyy7BYEoQKNJFwPeC+NGRYJ",
-  "size": 71280608,
+  "notes_signature": "d02gfMwjzjoTpFT0nbpYTO7GM4uRIra1dLS+FbrXVagUDXhCZF0yO5+v9hf7qXlemWKOSa2CXfTI/aJnQdBlp3gXmJBXWheG83YXY3JLZjR2/lw/8X6CwcXLGhbEQLUHC6lqCt6ECadt6XWP03IzFOYWatLIpdP1UDwQzNogRAXKM7h+e7zEhGhIkJ5xts1VzHCkXPir6Qj04st/Jdil/C8NqT35Lw8Vc0NvXHna/joil3L+EQZuSwabSirasq38SQy4T/EzwR388P+/OJEEzXf7B2/igdZw3jLlIGx/0f7feFxjlvGsZPz4wzxAGY3rbO/G7OrH9FkRL0OpBcqg5OSK/VxOD4XC54NDiLFLSxbhw3APxhyRCpCnna8M+e7wUD/5zVQ83nCzf4dZ6qIhz9SteDYRYAgErYZesnTaqN8wufIaqGv5d5WnkUVfF2x1pxu1pWSDg2pyvOVHZ2iR/B4Fv8jQlKXy1vMPc1JkfaX6gG+JAZqoHt3R2Bf39bHr",
+  "sha256": "d13c1c7fdddc8838036c9476816b77b6c15140108e8a1624508e4d4a21d74429",
+  "signature": "qgYPzqKWFMYMW0VUruzKv0WR7Risn5/AAc/iUkAnq6MSz0Ef02WxADIiaARdDLCmK/y3psJ1Z0DcdyPup2j8aeiGLTJ6JT1E+wBD/trPO34S6yrkqk2SCNUpVvLT6Lg36S7H+450NWdnS4nLTBWKwGfXkrhsQhZsPTVOWSidSVhwr1Q8mHRXmIXrWxsj8/SgvyPPfz+QwVBlSnb9vD5zrlTMQS/FqZwsTYhGlCjXwLQo9JJXB9qyzJZkrBojHzkxBLJfGMlR6MROdaRr38x/EhGQHEgODdY3dupMM5Rq/c/2gywGhBOFgt1ME4oYYRf4G83rG4wGa9nQC9Qw+cJSkbGbIjQrRZoXPFbmARe+83/+JgSDWf3auTfl5yz7hvWNuNhIc1er90NLQMZWvdRHf/to1mSMVu5L4HHxILIwymM2zPY/LB1e4mwf10TONon98kWvVllnJnS6A7iKCS2wRTHt78Mf/MzJnLSASBzttZ1Pxd0Ht9n8NRRz2LNungv4",
+  "size": 71860072,
   "starter": 1,
-  "version": "0.6.8"
+  "version": "0.6.9"
 }
