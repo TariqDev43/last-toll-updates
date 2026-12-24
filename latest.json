@@ -2,16 +2,17 @@
   "date": "2026-12-24",
   "engine": "4.8",
   "notes": [
-    "The first heavy blow of sword and shield, and of the one-hand axe, is a new cut: he stays upright.",
-    "With sword and shield it reaches a little further, so all three heavy blows land.",
-    "Light chains flow: each click runs straight into the next swing.",
-    "Two light blows that end low come back up about twice as fast.",
-    "To try: F7 makes small enemies flinch, and the third heavy knocks them down. F7 again turns it off."
+    "The Tollbound Brute walks and strikes with real motion. When he walks, his feet plant.",
+    "His entrance is one clean movement. The right arm no longer flies up and bends.",
+    "The club sits in his closed fist in every blow, and he drags it when he walks.",
+    "The club is dark, knotted wood with black iron. A slam throws up dark stone and dust.",
+    "The camera stays as close, keeps your feet above his name and turns when you roll past him.",
+    "The kick's sound follows his foot."
   ],
-  "notes_signature": "d02gfMwjzjoTpFT0nbpYTO7GM4uRIra1dLS+FbrXVagUDXhCZF0yO5+v9hf7qXlemWKOSa2CXfTI/aJnQdBlp3gXmJBXWheG83YXY3JLZjR2/lw/8X6CwcXLGhbEQLUHC6lqCt6ECadt6XWP03IzFOYWatLIpdP1UDwQzNogRAXKM7h+e7zEhGhIkJ5xts1VzHCkXPir6Qj04st/Jdil/C8NqT35Lw8Vc0NvXHna/joil3L+EQZuSwabSirasq38SQy4T/EzwR388P+/OJEEzXf7B2/igdZw3jLlIGx/0f7feFxjlvGsZPz4wzxAGY3rbO/G7OrH9FkRL0OpBcqg5OSK/VxOD4XC54NDiLFLSxbhw3APxhyRCpCnna8M+e7wUD/5zVQ83nCzf4dZ6qIhz9SteDYRYAgErYZesnTaqN8wufIaqGv5d5WnkUVfF2x1pxu1pWSDg2pyvOVHZ2iR/B4Fv8jQlKXy1vMPc1JkfaX6gG+JAZqoHt3R2Bf39bHr",
-  "sha256": "d13c1c7fdddc8838036c9476816b77b6c15140108e8a1624508e4d4a21d74429",
-  "signature": "qgYPzqKWFMYMW0VUruzKv0WR7Risn5/AAc/iUkAnq6MSz0Ef02WxADIiaARdDLCmK/y3psJ1Z0DcdyPup2j8aeiGLTJ6JT1E+wBD/trPO34S6yrkqk2SCNUpVvLT6Lg36S7H+450NWdnS4nLTBWKwGfXkrhsQhZsPTVOWSidSVhwr1Q8mHRXmIXrWxsj8/SgvyPPfz+QwVBlSnb9vD5zrlTMQS/FqZwsTYhGlCjXwLQo9JJXB9qyzJZkrBojHzkxBLJfGMlR6MROdaRr38x/EhGQHEgODdY3dupMM5Rq/c/2gywGhBOFgt1ME4oYYRf4G83rG4wGa9nQC9Qw+cJSkbGbIjQrRZoXPFbmARe+83/+JgSDWf3auTfl5yz7hvWNuNhIc1er90NLQMZWvdRHf/to1mSMVu5L4HHxILIwymM2zPY/LB1e4mwf10TONon98kWvVllnJnS6A7iKCS2wRTHt78Mf/MzJnLSASBzttZ1Pxd0Ht9n8NRRz2LNungv4",
-  "size": 71860072,
+  "notes_signature": "dqMdrbdf1Mqr9VQVHk6KHAXEZFQj7b2NG34vDTxDTc15dHXOurWn1PNMOvw8Ce0Bpz7mXqifJ+weTjYLc0YJ2KMocdN7V9RHV8ZV0gpVaPKFn6J0v1bd7sE4DTzGpWME0pkpYhm1HVimjvdMwr3sXc1xjV73x0mOfKT7pi8YW2SmtaVzESGb11jrhyL/KbgJEpTeDd2X8FtbuwNWx0t1V+bIrvY35fFXPkAwRb7U1j37+qg5KzUNuf7bqJUVJqYcsUI3Ad06FsaGf+dElPMReUD0Pxfune3JdSKcuXmJtY2Uk+qppyiXWangDS3FOaL0wAD+M0itPOgKWdi9hHUgPXhBMZJjIPmZw/iifp0DeP3LDuvSlY5eZLqFjznt4nZMAjMwWnhR5P3uSKSd/V35U6Fm/tyHYch6NyOggsdVsA1l/pmx3OU1VCBtcDUYKL1cG1s1Zh0/znAZTQFPAlHUJSxyh4/D5lRMN9Fk7IOhlg++pT9KCuuABH48IsCypkid",
+  "sha256": "0f08e599b8aaf08a82c71106f3e6bf868dfd1195c99471c7c1cdbaf3d882b8f5",
+  "signature": "hTRbSshH6/3NtINB1CwbEW0roTz7IbFTAo2sT0lsjPznXK5rCctqz1+wXY5n2tXIiBIBuv81cwafdb72182G7QSFokn0kya11HAcr5kqCeHJVfOgoJel16R1LljBQmNzQIyIWa1uzqZLEwbOdpMKQq5HmUUJ9QB3da3PmZvtdJQQXoLmunDfU+SPqWfYjQr0M/s/kkNgt/geel8+Lsp1KqI5Z49EaQzaBKKLrHl483y9B2d/dZ0BkdL6oBhFmSBmJ8zGgNfT/bYlkP59M88xIReyHnP7j451/BNaCBVjS0BsK9tdDQuNeSe248g1+/5N8s6KnmThQr09wwySjPjIdpUXoXnU+clQgRBDp//XE4cKYOWACA15HInS35NFmJpPRaJIwViZIwZU2wMI2XCPI7UClmmPjki9NVpT2VX0h5cOp3xH3Jx80we3TBgxLhjm48L6HwA6rlARc/ujfUJZqYdt6VQqKz3lWjBtKrff1DEYOTFCNoEhzJmodobAvx7+",
+  "size": 73480364,
   "starter": 1,
-  "version": "0.6.9"
+  "version": "0.7.0"
 }
