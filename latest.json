@@ -2,19 +2,19 @@
   "date": "2026-12-24",
   "engine": "4.8",
   "notes": [
-    "Parry: Shift and the block button turns a blade with the shield; then attack to stab.",
-    "A new iron look for the fight screen and the menus, with a title screen.",
-    "Pick your weapons from a menu.",
-    "Stronger blow effects, and the hero is lit better.",
-    "A steadier camera when locked on, and the big foe stays solid in front of you.",
-    "Left click attacks, right click blocks (Settings swaps back). V changes the sword's hand.",
-    "Enemy attacks are no longer announced by a sound: watch the blow.",
-    "The longsword in two hands does 10% more damage and costs 10% more stamina."
+    "No more gliding: in a blow you move only as far as your feet really step.",
+    "Enemies no longer slide into their blows either; they walk up, then strike.",
+    "Your reach is a little shorter standing still, so step in or attack from a run.",
+    "Running attacks carry the speed of your sprint.",
+    "After a parry, the follow-up stab now reaches the foe.",
+    "Lock-on changes only when you press its button: chest, one leg, the other leg.",
+    "Blades are worn steel, not glowing white, and sword sounds match the swing.",
+    "New axe swings, and new blows for the hollow and the soldier."
   ],
-  "notes_signature": "t3hi8muV6P4i9/5E2tyb4WrK8d1v76HrZ11QPpzxEx1Sjj5w8m5YnyyBeXIoBxhhj8nry94p1/xQJvIw7FY8Qxjc03IcBp9iNAVXj1ZYVbG75+VhbI+2gfinNgUNWILn+1j3rt8vIstj+wbSEssZ7YbYuKWOs2XwjEpy1VVaR7j4KDRU3hNyfrfJFSHnmsXYWLuurPD2QpIGxdBSLqNrK8wYTeDTj+8skc6lvANRZ9eWlTGmgaHf2iermodQVAAqU3YnHNqpbg4EdqVKBY2Utup+yt/6xaJslwLs+kIaSGuUsJsbq+EvCP8X0lLJWQRSk2TY3n3I14vbCM2kQ1jCeb6GsbNo61HOimq9ke6e0gpLsKBW5/yPvnWVA3ULXpFAUGopiYrz2qfaLPF0zy1NZbQhNd5jiQesu5BD7vTe8J6AqBFUrVbtRb9Ltd2HXPOfQF47jJgA9QV0d43Rs5nI6dEf/bkSd0hgdJ7Ea8YH381872Rpm4qf60DwXaPngzmD",
-  "sha256": "9906e4a5db018626c05ff449e919b8c6eeafae02f2e0c2be6961c1787070b8ac",
-  "signature": "SZ3tRq4QGNC9NQg2oNP9zot3nGdAI+sWMpvmnwOgVQP2EgMYaJH7QwHcEjWGqzBRdcGlMud160YAb1LkMyp51Og2d6VFKii0x1DXRXpUoL3DYOuFoCdkqv7xHMkXSLXZmMhJpJtHPNu8LUG+YviAbzOH8/Ytm8J3ruStkAGjIh9g2iHiU5fNbPFhRxDoGgWy35B6Z5uEYrtS0AuI29Jpm0QtpxrcI76y6i4ccgXxn5nOE25WWM8rvFQKZ+s/Dr09VVW4D+kW7b7pZE3KCArRNE3rYb8nUBnIUjcQDRZ4k0MUhei8fYzQ5P41UuyWKxNQajkARdASycSc+Fy7+EC22CSnWhr52PtfSRFckiritlZH0X8JEmOb9Fhf97aPN/1hrhG8gkUu8RNYq+zXrHiLC4C6z3Lv/o/KdipK/7D+VqJ9tDobK03IHu+G3HLfrRIDsBYkwsWyILrIrAUHxz5XwFO4qxf8xMS2uYiWHgKJkjdDvtZRd+4BUJo7kpFzvq/w",
-  "size": 70120504,
+  "notes_signature": "jERv4KDYn/pc0AoAFBecyVKVk8PIM+vQRdFhj17UVO0BDL74lkBT1ZOzaD6v8Ex3mSHA/lgDBUV0RC+jVjDJAd+khWMTvzNl2M55YGxCEvR5uaZR4GkqzN+JKXsZECarVWV6H0Jac+ieTFYT8oMW3PKmKsTd2oBSvU+bUK4PJQD3qHTsBKoP+U1Lvyzc+L03x1WD6CU1bm1Xmt3GBTkbRA+h8Xok44teVuEEw4IMiJ+8Z/HaMlswMZrMPvQ0M5Phk3ZmQK1JRmQXiXe/0S28OYGpcEBRlV8NcJkxUpeI9ZvUgYBlquNiZMvSz3A3D6lkO8oo2NNjAML170gJZEBPJboX86gEntqfSBPfwSILHIt3pu62IZ4q0qep6vrg8wrDQetOmLV2CjkcW24kMUb/3VGOmipnnJHJRfNP7St1i3lMWYlI5soxxb9FpzofJDe0wLEFPYFE82g36+xqSCtJJe9+6cGchQouXBtw6QqLliFTj7Lvpg6TCGG/C1BNiaNz",
+  "sha256": "78c34e435b6a36b4bfd2ca4bddfba8158e587ab0e4675b7f523f68c7ce454242",
+  "signature": "G7YgYq/XxNxd+8YNtEI2S3A0uSgAucpO6XYl7V59YcAJonKdun+fvFJ23r29aPpB7wkiqndhx6kjJzDzrXcNyz5BJkBTb9yDotlNrvXjcz5IFH1RpxHpBYYYXLxpVKYElLt7eCz8odl0pxMoylLUyNk9Pq9swmwJJTa5ZlVcO/Dp4xXWR3onJwqjxN1M1qg3DoFH1RTSrlz8+RF9fBqMKnRXRXPjgOM/XlkM7ZTtwATm82RF3hHK4VCEUPs5pbaZR/yWa/BlYS3DMaKhJfjaCrnjXt75vLD5AZV+Z+bLPOx9LJ5HsmT6irrNLKy8dwopx106MX4NMLIJoainO4GJoC7CCskIsS9/ykBDCm4RAgMwilPvmuoMYNBKW7l4Y/VP0g6K7t3VimUZ6Z8CrU0eZxgBquYvktlwGLLlqHlFVj8JO2nbleGngYXxnGT1NPJ67bpbgM0r8t5jezo+QMzNlJBR+JPc8/zV1VAqC0IofSNQuoPe+8F+WShPXPQ2XZML",
+  "size": 70318400,
   "starter": 1,
-  "version": "0.6.5"
+  "version": "0.6.6"
 }
