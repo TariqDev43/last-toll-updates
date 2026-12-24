@@ -17,7 +17,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 Godot's own list of the third-party software inside the engine (licence texts and copyright notices) is in `LICENSES-GODOT.txt`, next to the game.
 
 ## Grave warden animations: KayKit (CC0 1.0)
-Seven clips of the warden (a wide swing, a thrust, an overhead chop, idle, a heavy walk, a hit reaction and a fall) come from KayKit Character Animations 1.1 by Kay Lousberg, retargeted by us onto our own skeleton (tools/retarget.gd). Public domain (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/), no credit required; given here with thanks. https://www.kaylousberg.com
+Seven clips of the warden (a wide swing, a thrust, an overhead chop, idle, a heavy walk, a hit reaction and a fall), and the hero's one-handed thrust after a parry, come from KayKit Character Animations 1.1 by Kay Lousberg, retargeted by us onto our own skeleton (tools/retarget.gd). Public domain (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/), no credit required; given here with thanks. https://www.kaylousberg.com
 The warden's body is made of ready-made parts, recoloured and cut down by us (tools/build_warden.py): the Peasant body, arms and legs, the Ranger boots, one pauldron and the hooded head from Quaternius Modular Character Outfits (Fantasy, CC0 1.0, https://quaternius.com), and a Lantern_01 model from Poly Haven (CC0 1.0, https://polyhaven.com), cut to 700 triangles. Its torn coat skirt, short cape and its rusted blade are our own work (tools/build_warden.py).
 
 ## Hero and animations: Quaternius (CC0 1.0)
@@ -35,12 +35,24 @@ Animations: Mixamo (Adobe), used under the Mixamo terms. Converted by us onto ou
 ## Sound effects: ElevenLabs
 Sound effects generated with ElevenLabs (our account).
 
+## Fight screen (forged iron): made with the ElevenLabs image generator (our account)
+- Menu pictures (title and weapons backdrops, weapon and shield pictures): made with the ElevenLabs image generator, not hand drawn.
+The iron bars, the two arches, the flask, the bell shield and the weapon pictures on the fight screen (`assets/hud/atlas.png`) are
+AI-generated images made with ElevenLabs through its connector, then cut out, brightened and packed by us (`tools/build_hud.py`).
+They are not hand drawn. The mouse marks, key box, bar fills and soft shades are drawn by our code.
+
+## Fight screen fonts: SIL Open Font License 1.1
+Cormorant Garamond (Copyright 2015 the Cormorant Project Authors) and Crimson Pro (Copyright 2018 the Crimson Pro Project Authors).
+Licence texts, shipped with the game: `assets/hud/OFL-CormorantGaramond.txt`, `assets/hud/OFL-CrimsonPro.txt`.
+
 ## The troll's body: "Horned Abyssal", Inferno Enemy Pack, CC BY 4.0, Sotudios
 Changes by us: cut from 56k to 40k triangles, our skeleton fitted to the model in its own shape and proportions (evenly scaled), rigged and weighted by us, recoloured to ash stone with dull embers, our own tiling grain added. Licence: https://creativecommons.org/licenses/by/4.0/
 
 ## The first enemy set (small enemies)
 All CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . Changed: cut to 12k triangles, maps to 1K and retoned, bent to our skeleton.
 - Heavy knight body: "Corrupted Enemy Pack by Sotudios" (Unholy Knight; emblem on the breast painted out).
+- The new hero body (a look not yet worn in the game and not in the export: built into tools/proof/): the same Unholy Knight from "Corrupted Enemy Pack by Sotudios", CC BY 4.0.
+  Changed: emblem painted out, gilding dulled, helmet drawn in and darkened, bent to our skeleton; our own hood and torn cloth added.
 - Hollow body: "Undead Enemy Pack by Sotudios" (Rotwalker).
 - Shield soldier body: "Undead Enemy Pack by Sotudios" (Ossuary Legionary).
 

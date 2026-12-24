@@ -1,8 +1,20 @@
 {
+  "date": "2026-12-24",
   "engine": "4.8",
-  "sha256": "e1076aa69b87fdb70bc2601acd323ab75c42e7e1ef5efc0f0a5c13f333f9e0df",
-  "signature": "lIL5ldx4YbPywKS8hyWar9b0MXDQ82c5hmrjXTUBQV28X8iNYDVsGwHVqaMYOyDY7nSxmvjYh1zro2Gg5fKc9w6VOfjL+vl14YW9oS9LIYglDgStd561Vob5f05PsUx2nxkvvOX2I17V8ECeUPvld7SqoL+3G9mLexIbWBzVaZR3yTQdcmnKYU1wRFGxpinYvyLdlFQGmiM77ong+G65tDFDpq81M6Hdz9poGGMDrsRakH20QIrVKFFtSw4yb6a+HP1pTz1nKt7mMOPhRYAqKIxQwkemflVyYUQo1HFbSh8b24eNAKI+8Sik2toCEuDLKFEo0NWXK4y0fqtNYJmvSmmK4YJMjD+YhMtuAaA1QcTi/aGgbFGx/QjxGQzLdmiHzsjdL8VBYx4AuIIPo/LQJNp+/uTaldAlbrnScj4pLShz1CluTJddGfXq+Wfs4YXx1AnvGWjQJaHCeVDKV+W2bzKT3ESAAI3swlTDWA8R5BTgaLRaUgTm6S799kgXqr+J",
-  "size": 66622424,
+  "notes": [
+    "Parry: Shift and the block button turns a blade with the shield; then attack to stab.",
+    "A new iron look for the fight screen and the menus, with a title screen.",
+    "Pick your weapons from a menu.",
+    "Stronger blow effects, and the hero is lit better.",
+    "A steadier camera when locked on, and the big foe stays solid in front of you.",
+    "Left click attacks, right click blocks (Settings swaps back). V changes the sword's hand.",
+    "Enemy attacks are no longer announced by a sound: watch the blow.",
+    "The longsword in two hands does 10% more damage and costs 10% more stamina."
+  ],
+  "notes_signature": "t3hi8muV6P4i9/5E2tyb4WrK8d1v76HrZ11QPpzxEx1Sjj5w8m5YnyyBeXIoBxhhj8nry94p1/xQJvIw7FY8Qxjc03IcBp9iNAVXj1ZYVbG75+VhbI+2gfinNgUNWILn+1j3rt8vIstj+wbSEssZ7YbYuKWOs2XwjEpy1VVaR7j4KDRU3hNyfrfJFSHnmsXYWLuurPD2QpIGxdBSLqNrK8wYTeDTj+8skc6lvANRZ9eWlTGmgaHf2iermodQVAAqU3YnHNqpbg4EdqVKBY2Utup+yt/6xaJslwLs+kIaSGuUsJsbq+EvCP8X0lLJWQRSk2TY3n3I14vbCM2kQ1jCeb6GsbNo61HOimq9ke6e0gpLsKBW5/yPvnWVA3ULXpFAUGopiYrz2qfaLPF0zy1NZbQhNd5jiQesu5BD7vTe8J6AqBFUrVbtRb9Ltd2HXPOfQF47jJgA9QV0d43Rs5nI6dEf/bkSd0hgdJ7Ea8YH381872Rpm4qf60DwXaPngzmD",
+  "sha256": "9906e4a5db018626c05ff449e919b8c6eeafae02f2e0c2be6961c1787070b8ac",
+  "signature": "SZ3tRq4QGNC9NQg2oNP9zot3nGdAI+sWMpvmnwOgVQP2EgMYaJH7QwHcEjWGqzBRdcGlMud160YAb1LkMyp51Og2d6VFKii0x1DXRXpUoL3DYOuFoCdkqv7xHMkXSLXZmMhJpJtHPNu8LUG+YviAbzOH8/Ytm8J3ruStkAGjIh9g2iHiU5fNbPFhRxDoGgWy35B6Z5uEYrtS0AuI29Jpm0QtpxrcI76y6i4ccgXxn5nOE25WWM8rvFQKZ+s/Dr09VVW4D+kW7b7pZE3KCArRNE3rYb8nUBnIUjcQDRZ4k0MUhei8fYzQ5P41UuyWKxNQajkARdASycSc+Fy7+EC22CSnWhr52PtfSRFckiritlZH0X8JEmOb9Fhf97aPN/1hrhG8gkUu8RNYq+zXrHiLC4C6z3Lv/o/KdipK/7D+VqJ9tDobK03IHu+G3HLfrRIDsBYkwsWyILrIrAUHxz5XwFO4qxf8xMS2uYiWHgKJkjdDvtZRd+4BUJo7kpFzvq/w",
+  "size": 70120504,
   "starter": 1,
-  "version": "0.6.4"
+  "version": "0.6.5"
 }
