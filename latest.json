@@ -1,18 +1,16 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "engine": "4.8",
   "notes": [
-    "The Tollbound Brute walks and strikes with real motion. When he walks, his feet plant.",
-    "His entrance is one clean movement. The right arm no longer flies up and bends.",
-    "The club sits in his closed fist in every blow, and he drags it when he walks.",
-    "The club is dark, knotted wood with black iron. A slam throws up dark stone and dust.",
-    "The camera stays as close, keeps your feet above his name and turns when you roll past him.",
-    "The kick's sound follows his foot."
+    "You are a new knight: dark plated armour, a torn cape, a hood and a ragged skirt.",
+    "The cape and the skirt swing with every step, blow and roll.",
+    "Fights feel the same: same timing, reach and damage.",
+    "Knight model: \"Silfur - Dark Knight\" by skrom (CC BY 4.0), changed by us. Links in CREDITS.md."
   ],
-  "notes_signature": "dqMdrbdf1Mqr9VQVHk6KHAXEZFQj7b2NG34vDTxDTc15dHXOurWn1PNMOvw8Ce0Bpz7mXqifJ+weTjYLc0YJ2KMocdN7V9RHV8ZV0gpVaPKFn6J0v1bd7sE4DTzGpWME0pkpYhm1HVimjvdMwr3sXc1xjV73x0mOfKT7pi8YW2SmtaVzESGb11jrhyL/KbgJEpTeDd2X8FtbuwNWx0t1V+bIrvY35fFXPkAwRb7U1j37+qg5KzUNuf7bqJUVJqYcsUI3Ad06FsaGf+dElPMReUD0Pxfune3JdSKcuXmJtY2Uk+qppyiXWangDS3FOaL0wAD+M0itPOgKWdi9hHUgPXhBMZJjIPmZw/iifp0DeP3LDuvSlY5eZLqFjznt4nZMAjMwWnhR5P3uSKSd/V35U6Fm/tyHYch6NyOggsdVsA1l/pmx3OU1VCBtcDUYKL1cG1s1Zh0/znAZTQFPAlHUJSxyh4/D5lRMN9Fk7IOhlg++pT9KCuuABH48IsCypkid",
-  "sha256": "0f08e599b8aaf08a82c71106f3e6bf868dfd1195c99471c7c1cdbaf3d882b8f5",
-  "signature": "hTRbSshH6/3NtINB1CwbEW0roTz7IbFTAo2sT0lsjPznXK5rCctqz1+wXY5n2tXIiBIBuv81cwafdb72182G7QSFokn0kya11HAcr5kqCeHJVfOgoJel16R1LljBQmNzQIyIWa1uzqZLEwbOdpMKQq5HmUUJ9QB3da3PmZvtdJQQXoLmunDfU+SPqWfYjQr0M/s/kkNgt/geel8+Lsp1KqI5Z49EaQzaBKKLrHl483y9B2d/dZ0BkdL6oBhFmSBmJ8zGgNfT/bYlkP59M88xIReyHnP7j451/BNaCBVjS0BsK9tdDQuNeSe248g1+/5N8s6KnmThQr09wwySjPjIdpUXoXnU+clQgRBDp//XE4cKYOWACA15HInS35NFmJpPRaJIwViZIwZU2wMI2XCPI7UClmmPjki9NVpT2VX0h5cOp3xH3Jx80we3TBgxLhjm48L6HwA6rlARc/ujfUJZqYdt6VQqKz3lWjBtKrff1DEYOTFCNoEhzJmodobAvx7+",
-  "size": 73480364,
+  "notes_signature": "aHsVDssTnLH22zlV89xAFg8KjJ8igf4Qp379mcqEthtJvSzmbcXS6hsVISkzzALtNiFs/DySet2QTD6Fi6gr+PaS5qHJXLtnUFpmiI5/ODB9LzMdzqcoQurlRFRaqBXDe2VsN5RquQbUXsgZ4xM0awxy+cVDAk5lSnqSD08dnuGJIbSoInwWA1gesPq6J6pUeyoJ7gNkazYJ0mMkCMaFmm/dTpUXPlef7gcytvWfpATVcm9RXbr2/wKy3W05xR9CGA8otSGUdAFTC9cVYseVS6v4w1EYKg9+ImGyh1KQK2MeuMv23mhBgwPPTnarU5VPYrIBU5cOZEhdb59x/bOcdl57g4dIejh4nKkkZpPPtrdOzoAn/BH1u0I+8Zk34BS3MwGqEgEWdvK14jQRDZerYN6CER2rqeUNClvSipijGYrCgzUkvvTlL8zd1FJEA/Lr8kJIv60T3w5JShwzo4SNKklWslK8ORzndt1lB4eotsCVegS4//i+imGG+7CDTONT",
+  "sha256": "cec857361c94c0bb183da4cfcfb2e87081e9b381719344e63a0a44c1b04a4852",
+  "signature": "lozVHlPiiYgzjElPnbVsKp5NEgTrahP/oOhfGPkK/e6W1qfhCAFqABanJBhEGaBdPHUEWYBVkrqJtHr4W2MfwIFj6+BOIyFWv7LBjZiUSTD/Bvkr47tvBHqs8d52vQlpBdKeRIdQRyuAIjqyvp5mGYxojnKC3EzI591pPV71xmXZ+dBEHUPeJnCZZCnBlmEJflFLZoKlKS2jv8K3DyCaPTTFA8lGg+BGcSLzdfFRAHVIzNhE3Qkcgz132oaBAKS/I+ZFec4TZsJJbY6mZsK3st4U9eIgiUh3yStiNH/1oYY2w34/HAi8jP1xEKbgHsI/78VpK/H3ZMcXKBauY+lICjgnjAkDaO6cD2kqL05YJcuWOYCrG7NspmKtz6Kwg54vLv9aAzPcOqvVWUcypRO59VLihtM7SWVmTPOikOsEJsgBBrqFZ2twhb/iegGoT/b8dMzeW3Hj89uJ0X0UO+72hlcF2YTp+6aP0rmGrPNz+yKAfY44wYfMWoW2cqhWnwV1",
+  "size": 81262024,
   "starter": 1,
-  "version": "0.7.0"
+  "version": "0.7.1"
 }

@@ -48,11 +48,15 @@ Licence texts, shipped with the game: `assets/hud/OFL-CormorantGaramond.txt`, `a
 ## The troll's body: "Horned Abyssal", Inferno Enemy Pack, CC BY 4.0, Sotudios
 Changes by us: cut from 56k to 40k triangles, our skeleton fitted to the model in its own shape and proportions (evenly scaled), rigged and weighted by us, recoloured to ash stone with dull embers, our own tiling grain added. Licence: https://creativecommons.org/licenses/by/4.0/
 
+## The hero's body: "Silfur – Dark Knight | Game-Ready Character" by skrom, CC BY 4.0
+https://sketchfab.com/3d-models/silfur-dark-knight-game-ready-character-b2248f993dd142e6a62326a0cd4ace49 (author: https://sketchfab.com/skrom00). Licence, as written in the
+model file itself: https://creativecommons.org/licenses/by/4.0/ . Changed by us (tools/silfur_hero.py, tools/silfur_dress.py): head, hair and eyes left out, cut from 78k to 25k
+triangles, bent to our skeleton, colours taken out and dirtied, maps to 1K. The hood, scarf, torn skirt and belts, and how the cloth swings, are our own work.
+The hero worn up to 0.7.0 (Quaternius, above) is still in the game for its skeleton and clips.
+
 ## The first enemy set (small enemies)
 All CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . Changed: cut to 12k triangles, maps to 1K and retoned, bent to our skeleton.
 - Heavy knight body: "Corrupted Enemy Pack by Sotudios" (Unholy Knight; emblem on the breast painted out).
-- The new hero body (a look not yet worn in the game and not in the export: built into tools/proof/): the same Unholy Knight from "Corrupted Enemy Pack by Sotudios", CC BY 4.0.
-  Changed: emblem painted out, gilding dulled, helmet drawn in and darkened, bent to our skeleton; our own hood and torn cloth added.
 - Hollow body: "Undead Enemy Pack by Sotudios" (Rotwalker).
 - Shield soldier body: "Undead Enemy Pack by Sotudios" (Ossuary Legionary).
 
